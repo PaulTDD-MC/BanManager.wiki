@@ -1,7 +1,9 @@
 This is the **Commands / Permission** page:
 
 <> = essential
+
 [] = optional
+
 permission for all commands can be granted by: banmanager.command.*
 
 | Command | Description | Permission|
