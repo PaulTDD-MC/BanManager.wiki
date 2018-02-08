@@ -15,6 +15,7 @@ permission for all commands can be granted by: banmanager.command.*
 | /bm gui | Open the gui | banmanager.command.gui |
 | /bm bans | List all banned players | banmanager.command.banlist |
 | /bm mutes | List all muted players | banmanager.command.mutelist |
+| /bm setlang [language] [player] | Open the language gui or set the language | banmanager.command.language |
 | /ban <player> [reason] | Ban a player | banmanager.command.ban |
 | /tempban <player> <duration> [reason] | Tempban a player | banmanager.command.tempban |
 | /unban <player> | Unban a player | banmanager.command.unban |
